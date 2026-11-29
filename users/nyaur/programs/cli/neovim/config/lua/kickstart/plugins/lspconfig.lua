@@ -106,10 +106,12 @@ vim.lsp.enable 'nixd'
 local servers = {
   quick_lint_js = {},
   ts_ls = {},
+  pyrefly = {},
   texlab = {},
 
   stylua = {}, -- Used to format Lua code
   prettierd = {},
+  pylint = {},
   nixfmt = {},
 
   -- Special Lua Config, as recommended by neovim help docs
