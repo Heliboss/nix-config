@@ -16,7 +16,10 @@
 
   networking.hostName = "graysteel";
 
-  boot.zswap.enable = true;
+  boot = {
+    loader.systemd-boot.configurationLimit = 2;
+    zswap.enable = true;
+  };
 
   swapDevices = [
     {
