@@ -104,6 +104,7 @@ vim.api.nvim_create_autocmd('LspAttach', {
 vim.lsp.enable 'nixd'
 ---@type table<string, vim.lsp.Config>
 local servers = {
+  superhtml = {},
   quick_lint_js = {},
   ts_ls = {},
   pyrefly = {},
