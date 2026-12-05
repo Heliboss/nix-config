@@ -22,7 +22,7 @@
         "hyprland.start"
         (lib.generators.mkLuaInline ''
           function()
-            hl.exec_cmd 'sleep 10; otd loadsettings ${flake}/users/nyaur/programs/creativity/OpenTabletDriver/Presets/Art.json'
+            hl.exec_cmd 'sleep 10; otd loadsettings ~/.config/OpenTabletDriver/Presets/Art.json'
             hl.exec_cmd 'sleep 10; easyeffects -w --service-mode'
           end
         '')
