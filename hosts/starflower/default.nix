@@ -21,12 +21,13 @@
     ../common/optional/gnupg.nix
     ../common/optional/virt-manager.nix
     ../common/optional/joycond.nix
+    ../common/optional/cachyos.nix
   ];
 
   networking.hostName = "starflower";
 
   boot = {
-    kernelPackages = pkgs.linuxPackages_latest;
+    kernelPackages = pkgs.cachyosKernels.linuxPackages-cachyos-latest;
     zswap.enable = true;
   };
 
