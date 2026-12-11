@@ -7,3 +7,4 @@ local Rule = require 'nvim-autopairs.rule'
 local cond = require 'nvim-autopairs.conds'
 npairs.setup {}
 npairs.add_rule(Rule('<', '>', 'html'))
+npairs.add_rule(Rule('$$', '$$', 'tex'))
