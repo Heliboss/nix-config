@@ -22,6 +22,7 @@
     ../common/optional/virt-manager.nix
     ../common/optional/joycond.nix
     ../common/optional/cachyos.nix
+    ../common/optional/scx.nix
   ];
 
   networking.hostName = "starflower";
