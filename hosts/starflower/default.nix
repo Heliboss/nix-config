@@ -35,7 +35,7 @@
   swapDevices = [
     {
       device = "/swap/swapfile";
-      size = 7304;
+      size = 21912;
     }
   ];
 
