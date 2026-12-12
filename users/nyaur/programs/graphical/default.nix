@@ -36,5 +36,6 @@
     feh
     qpwgraph
     keepassxc
+    brave
   ];
 }
