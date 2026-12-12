@@ -51,7 +51,7 @@ hl.config {
     gaps_out = 5,
     gaps_workspaces = 50,
 
-    border_size = 1,
+    border_size = 2,
     col = {
       active_border = 'rgba(ea9a97FF)',
       inactive_border = 'rgba(313136FF)',
@@ -259,7 +259,6 @@ hl.window_rule {
     title = 'Minecraft.*|Raspberry Flavoured.*',
   },
   rounding = 0,
-  confine_pointer = true,
 }
 hl.window_rule {
   name = 'reaper',
