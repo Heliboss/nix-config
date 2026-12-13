@@ -16,6 +16,7 @@
       tree-sitter
       go
       nodejs
+      python3
       nixd
     ];
   };
