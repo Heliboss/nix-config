@@ -6,6 +6,7 @@ hl.config {
 }
 
 -- Permissions
+hl.permission { binary = '/nix/store/[a-z0-9]{32}-hyprlock-[0-9.]*/bin/hyprlock', type = 'screencopy', mode = 'allow' }
 hl.permission { binary = '/nix/store/[a-z0-9]{32}-grim-[0-9.]*/bin/grim', type = 'screencopy', mode = 'allow' }
 hl.permission { binary = '/nix/store/[a-z0-9]{32}-hyprpicker-[0-9.]*/bin/hyprpicker', type = 'screencopy', mode = 'allow' }
 hl.permission { binary = '/nix/store/[a-z0-9]{32}-wl-screenrec-[0-9.]*/bin/wl-screenrec', type = 'screencopy', mode = 'allow' }
@@ -82,8 +83,8 @@ hl.config {
 
     -- Dim
     dim_inactive = true,
-    dim_strength = 0.075,
-    dim_special = 0.07,
+    dim_strength = 0.15,
+    dim_special = 0.1,
   },
 
   animations = {
@@ -180,6 +181,7 @@ hl.layer_rule {
     namespace = 'rofi',
   },
   animation = 'slide bottom',
+  dim_around = true,
 }
 
 -- Window rules
