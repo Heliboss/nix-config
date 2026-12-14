@@ -9,7 +9,7 @@
 @define-color bg-selected #fabd2f;
  
 * {
-    font-family: JetBrainsMono NFP;
+    font-family: Aporetic Sans;
     font-weight: bold;
 	font-size: 14px
 }
@@ -205,7 +205,7 @@
 }
  
 .widget-buttons-grid>flowbox>flowboxchild>button {
-    margin: 3px;
+    margin: 19px;
     background: @cc-bg;
     border-radius: 5px;
     color: @text-color
