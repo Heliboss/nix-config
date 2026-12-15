@@ -6,4 +6,4 @@
 ## Run
 rofi \
     -show drun \
-    -theme .config/rofi/launcher/style.rasi
+    -theme .config/rofi/drun/style.rasi
