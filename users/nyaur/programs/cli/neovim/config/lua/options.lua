@@ -84,4 +84,7 @@ vim.o.confirm = true
 -- LaTeX as default .tex flavor
 vim.g.tex_flavor = 'latex'
 
+-- Set fish as shell
+vim.o.shell = 'fish'
+
 -- vim: ts=2 sts=2 sw=2 et
