@@ -1,3 +1,5 @@
 function fish_greeting
-  fastfetch
+  if test "$TERM" = "foot"
+    fastfetch
+  end
 end
