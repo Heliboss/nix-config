@@ -263,6 +263,13 @@ hl.window_rule {
   rounding = 0,
 }
 hl.window_rule {
+  name = 'warframe',
+  match = {
+    title = 'Warframe',
+  },
+  fullscreen = true,
+}
+hl.window_rule {
   name = 'reaper',
   match = {
     class = 'REAPER',
