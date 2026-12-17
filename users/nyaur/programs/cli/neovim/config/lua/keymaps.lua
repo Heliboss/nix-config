@@ -81,7 +81,7 @@ vim.api.nvim_create_autocmd('FileType', {
     'man',
     'qf',
     'scratch',
-    'vim',
+    'yazi',
     'TelescopePrompt',
   },
   callback = function(args)
