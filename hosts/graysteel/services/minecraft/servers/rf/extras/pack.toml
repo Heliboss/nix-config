@@ -1,12 +1,12 @@
 name = "RF Extras"
 author = "heliboss"
-version = "1.0.0"
+version = "1.1.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "6bdd0c3c0a64561c8851fa8853c315927dfc50faad4fc9953b3691c4802c80cb"
+hash = "46841577877f0ee3bc05fdd4a00f7953471be27bc556ada3f6702a8c2e9d44f5"
 
 [versions]
 forge = "43.5.1"

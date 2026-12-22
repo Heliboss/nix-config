@@ -16,6 +16,11 @@ hash = "a52f1e092222ef300f02cdf2a3043bbd9a2ba31f341aa4dabf36b618d952d034"
 metafile = true
 
 [[files]]
+file = "mods/connectivity.pw.toml"
+hash = "1d363946c139207ba6c64a4c77629bfb6a5d8dc1405a65a6869e676a4889a44f"
+metafile = true
+
+[[files]]
 file = "mods/cosmetic-armor-reworked.pw.toml"
 hash = "c98b92c96eb546872a0d203969ddba29a17f6ab0e57ff93081d81a138562e8b7"
 metafile = true
