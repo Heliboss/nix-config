@@ -6,7 +6,7 @@ let
   };
   extras = pkgs.fetchPackwizModpack {
     src = ./extras;
-    packHash = "sha256-kRg1dSm6+QWUgHVDzXwvY+8nla8xsh8C0Y5vBeHJb6I=";
+    packHash = "sha256-t5xI6u6cNitb6zdeptCvIzQlyyy/IZFwjpY8gosWIKE=";
   };
   modpack-with-extras = pkgs.runCommand "modpack-with-extras" { } ''
     mkdir -p $out/mods
