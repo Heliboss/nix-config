@@ -28,7 +28,7 @@
   networking.hostName = "starflower";
 
   boot = {
-    kernelPackages = pkgs.cachyosKernels.linuxPackages-cachyos-latest;
+    kernelPackages = pkgs.cachyosKernels.linuxPackages-cachyos-latest-lto-x86_64-v4;
     zswap.enable = true;
   };
 
