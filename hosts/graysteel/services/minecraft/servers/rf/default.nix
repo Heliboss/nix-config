@@ -29,9 +29,9 @@ in
       level-seed = "-83849377387518384";
       motd = "Now with Verity!";
       online-mode = false;
-      simulation-distance = 4;
+      simulation-distance = 5;
       spawn-protection = 0;
-      view-distance = 12;
+      view-distance = 5;
     };
     symlinks = {
       "mods" = "${modpack-with-extras}/mods";
