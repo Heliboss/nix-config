@@ -30,6 +30,9 @@
   boot = {
     kernelPackages = pkgs.cachyosKernels.linuxPackages-cachyos-latest-lto-x86_64-v4;
     zswap.enable = true;
+    kernel.sysctl = {
+      "vm.swappiness" = 10;
+    };
   };
 
   swapDevices = [
